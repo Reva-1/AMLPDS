@@ -1,0 +1,12 @@
+torch
+transformers
+textattack
+shap
+flask
+flask_login
+scikit-learn
+pandas
+pytest
+matplotlib
+plotly
+numpy<2

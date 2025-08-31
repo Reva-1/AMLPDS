@@ -1,0 +1,33 @@
+body {
+    background: #000;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    position: relative;
+}
+#bg-3d {
+    position: fixed;
+    z-index: 0;
+    top:0;left:0;width:100vw;height:100vh;
+}
+.container {
+    position: relative;
+    z-index: 2;
+    background: rgba(30,30,30,0.7);
+    border-radius: 20px;
+    box-shadow: 0 16px 40px 0 rgba(0,0,0,0.6);
+}
+.result {
+    font-size: 1.2em;
+    padding: 1em;
+    background: rgba(255,255,255,0.1);
+    border-radius: 12px;
+    border: 2px solid #00ffe7;
+    animation: popin 0.7s cubic-bezier(.23,1.02,.36,.94);
+}
+@keyframes popin {
+    0% {transform: scale(0.5) rotateY(45deg);}
+    100% {transform: scale(1) rotateY(0);}
+}
+.modal { display:none; position:fixed;top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,0.8);z-index:100;}
+.modal-content { background:#222;color:#fff;padding:2em;border-radius:12px;max-width:600px;margin:10vh auto;position:relative;}
+.close { position:absolute;top:10px;right:20px;color:#fff;font-size:32px;cursor:pointer;}

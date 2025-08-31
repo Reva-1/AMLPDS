@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Detector - Register</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/three@0.144.0/build/three.min.js"></script>
+</head>
+<body>
+    <div id="bg-3d"></div>
+    <div class="login-container">
+        <div class="login-card">
+            <div class="login-header">
+                <h1>📝 Create Account</h1>
+                <p>Join the Phishing Detection System</p>
+            </div>
+            <form method="POST" class="login-form">
+                <div class="input-group">
+                    <input type="text" name="username" placeholder="Username" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" name="password" placeholder="Password" required>
+                </div>
+                {% if error %}
+                <div class="alert alert-danger mt-2">{{ error }}</div>
+                {% endif %}
+                <button type="submit" class="login-btn register-btn">Register</button>
+            </form>
+            <div class="login-footer">
+                <p>Already have an account? <a href="/login">Login here</a></p>
+            </div>
+        </div>
+    </div>
+    <script src="/static/3d_bg.js"></script>
+</body>
+</html>
